@@ -1,0 +1,86 @@
+<header class="site-header">
+
+   <!-- Ola superior izquierda -->
+  <svg class="header-wave header-wave-left" viewBox="0 0 700 316" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="olaIzq" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#16919F"/>
+        <stop offset="1" stop-color="#62BEC8"/>
+      </linearGradient>
+    </defs>
+    <path fill="#DDF1F3" d="M0 0 H720 C580 10 510 50 435 96 C360 150 320 180 270 205 C180 255 100 285 0 298 Z"/>
+    <path fill="#A5DCE3" d="M0 0 H640 C540 15 490 30 435 58 C370 95 330 145 270 188 C180 250 100 280 0 288 Z"/>
+    <path fill="url(#olaIzq)" d="M0 0 H520 C450 20 400 45 355 76 C300 115 255 170 190 213 C130 252 60 275 0 275 Z"/>
+    <!-- franja oscura -->
+    <path fill="#127D8C" d="M0 205 C50 208 100 200 140 188 C220 160 280 120 355 76 C300 115 255 170 190 213 C130 252 60 275 0 275 Z"/>
+  </svg>
+
+  <!-- Ola inferior derecha -->
+  <svg class="header-wave header-wave-right" viewBox="0 0 780 316" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="olaDer" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#115666"/>
+        <stop offset="1" stop-color="#0B7484"/>
+      </linearGradient>
+    </defs>
+    <path fill="#DDF1F3" d="M0 316 C90 310 160 298 230 266 C300 232 340 205 380 186 C425 161 475 108 530 76 C590 35 650 5 720 0 H780 V316 Z"/>
+    <path fill="#A5DCE3" d="M148 316 C220 305 280 290 330 266 C390 240 420 225 460 186 C500 145 520 110 560 76 C610 30 660 0 725 0 H780 V316 Z"/>
+    <path fill="#07808F" d="M288 316 C320 306 350 298 378 281 C420 255 450 228 490 196 C530 163 565 130 610 106 C660 75 720 55 780 51 V316 Z"/>
+    <path fill="url(#olaDer)" d="M288 316 C350 298 385 275 430 246 C470 222 505 205 550 186 C590 168 620 152 660 141 C700 131 740 130 780 131 V316 Z"/>
+  </svg>
+
+    <div class="brand">
+
+        <!-- Logo de programación -->
+        <a href="index.html" class="brand-logo" aria-label="Inicio">
+            <span aria-hidden="true">&lt;/&gt;</span>
+        </a>
+
+        <!-- Nombre e identidad profesional -->
+        <div class="brand-info">
+
+            <h1 class="brand-name">
+                <span class="name-first">Pedro</span>
+                <span class="name-last">Picalua</span>
+            </h1>
+
+            <p class="brand-subtitle">
+                DESARROLLADOR WEB <span>·</span> FREELANCER
+            </p>
+
+        </div>
+
+        <!-- Tecnologías -->
+        <div class="brand-tech" aria-label="Tecnologías">
+
+            <i class="devicon-html5-plain colored" title="HTML5" aria-label="HTML5"></i>
+
+            <i class="devicon-css3-plain colored" title="CSS3" aria-label="CSS3"></i>
+
+            <i class="devicon-javascript-plain colored" title="JavaScript" aria-label="JavaScript"></i>
+
+            <i class="devicon-react-original colored" title="React" aria-label="React"></i>
+
+            <i class="devicon-github-original" title="GitHub" aria-label="GitHub"></i>
+
+        </div>
+
+    </div>
+
+    <!-- Botón hamburguesa existente -->
+    <button class="menu-toggle" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false">
+        ☰
+    </button>
+
+</header>
+
+<div class="nav-bg">
+    <nav id="menu" class="navegacion-principal contenedor">
+        <a href="index.html">Inicio</a>
+        <a href="sobremi.html">Sobre mí</a>
+        <a href="portafolio.html">Portafolio</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</div>
+
+<div id="menu-overlay"></div>
